@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/weavefox">
-    <img height="42" src="https://mdn.alipayobjects.com/huamei_4qpv3u/afts/img/W-AUSZMp21IAAAAAAAAAAAAAeocTAQFr/fmt.avif">
+    <img height="42" align="center" src="../weavefox.svg">
   </a>
   <p align="center">「用 AI 编织创意，让 AI 服务于人」</p>
   <p align="center">Weave creativity with AI, and let AI serve humanity.</p>
